@@ -1,3 +1,12 @@
+// Let the animated brand reveal finish before enabling page scrolling.
+const logoIntro = document.querySelector('.logo-intro');
+if (logoIntro) {
+  window.setTimeout(() => {
+    document.body.classList.remove('intro-active');
+    logoIntro.remove();
+  }, 4100);
+}
+
 const menuButton = document.querySelector('.menu-toggle');
 const nav = document.querySelector('.nav');
 menuButton.addEventListener('click', () => {
