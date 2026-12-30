@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#171714">
+  <meta name="description" content="A visual showcase concept for Delight Art Gallery. Discover expressive artwork and enquire about commissions.">
+  <title>Delight Art Gallery — Art That Speaks</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="intro-active">
+  <div class="logo-intro" aria-label="Delight Art Gallery">
+    <div class="intro-logo-mark" aria-hidden="true"><span class="intro-letter intro-d">D</span><span class="intro-letter intro-a">A</span></div>
+    <p class="intro-logo-name">DELIGHT <span>ART GALLERY</span></p>
+  </div>
+  <div class="grain" aria-hidden="true"></div>
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" aria-label="Delight Art Gallery home">
+      <span class="brand-mark" aria-hidden="true"><span class="brand-d">D</span><span class="brand-a">A</span></span>
+      <span class="brand-name">DELIGHT <i>ART GALLERY</i></span>
+    </a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#gallery">Gallery</a>
+      <a href="#story">Our story</a>
+      <a href="#commissions">Commissions</a>
+      <a class="nav-contact" href="#contact">Get in touch <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow reveal"><span class="eyebrow-line"></span> A WORLD OF CREATIVE EXPRESSION</p>
+        <h1 class="reveal">Art that<br><em>speaks.</em><br>Stories that stay.</h1>
+        <p class="hero-intro reveal">Step into a collection where imagination takes shape, colour finds its voice, and every piece has a story to tell.</p>
+        <div class="hero-actions reveal">
+          <a class="button button-light" href="#gallery">Explore the gallery <span>↗</span></a>
+          <a class="text-link" href="#story">Discover our world <span>↓</span></a>
+        </div>
+        <div class="hero-foot reveal"><span>CREATIVITY · CULTURE · CRAFT</span><span>ILORIN, NIGERIA</span></div>
+      </div>
+      <div class="hero-art">
+        <div class="hero-image-wrap">
+          <img src="https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?auto=format&fit=crop&w=1300&q=90" alt="Expressive framed artwork in a gallery">
+        </div>
+        <div class="hero-stamp"><span>THE ART<br>OF SEEING</span><b>✳</b></div>
+        <div class="hero-caption"><span>01 / 04</span><span>FIND BEAUTY IN EVERY DETAIL</span></div>
+      </div>
+      <div class="hero-scroll">SCROLL TO EXPLORE <span>↓</span></div>
+    </section>
+
+    <section class="intro-band" id="story">
+      <p class="eyebrow reveal">WELCOME TO DELIGHT</p>
+      <div class="intro-grid">
+        <h2 class="reveal">A little more<br>than <em>what you see.</em></h2>
+        <div class="intro-text reveal">
+          <p>Art invites us to pause, look closer and feel something new. This is a space for creative ideas, thoughtful details and visual experiences that leave a lasting impression.</p>
+          <a href="#contact" class="under-link">Let's create something meaningful <span>↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery-section" id="gallery">
+      <div class="section-heading reveal">
+        <div><p class="eyebrow">SELECTED INSPIRATION</p><h2>Explore the <em>collection.</em></h2></div>
+        <p>A glimpse into different moods, forms<br>and expressions of art.</p>
+      </div>
+      <div class="filter-row reveal" role="group" aria-label="Filter artwork">
+        <button class="filter active" data-filter="all">All works <span>06</span></button>
+        <button class="filter" data-filter="painting">Paintings</button>
+        <button class="filter" data-filter="portrait">Portraits</button>
+        <button class="filter" data-filter="sculpture">Sculpture & form</button>
+      </div>
+      <div class="art-grid">
+        <article class="art-card tall reveal" data-category="painting">
+          <div class="art-image"><img src="https://images.unsplash.com/photo-1577083552431-6e5fd01aa342?auto=format&fit=crop&w=1000&q=85" alt="Colourful abstract painting"><span class="art-number">01</span></div>
+          <div class="art-meta"><div><h3>Colour in Motion</h3><p>Painting · Abstract</p></div><span>↗</span></div>
+        </article>
+        <article class="art-card reveal" data-category="portrait">
+          <div class="art-image"><img src="https://images.unsplash.com/photo-1541961017774-22349e4a1262?auto=format&fit=crop&w=1000&q=85" alt="Expressive contemporary portrait artwork"><span class="art-number">02</span></div>
+          <div class="art-meta"><div><h3>Quiet Expression</h3><p>Portrait · Contemporary</p></div><span>↗</span></div>
+        </article>
+        <article class="art-card offset reveal" data-category="painting">
+          <div class="art-image"><img src="https://images.unsplash.com/photo-1578301978693-85fa9c0320b9?auto=format&fit=crop&w=1000&q=85" alt="Modern gallery painting"><span class="art-number">03</span></div>
+          <div class="art-meta"><div><h3>Beyond the Frame</h3><p>Painting · Modern</p></div><span>↗</span></div>
+        </article>
+        <article class="art-card reveal" data-category="sculpture">
+          <div class="art-image"><img src="https://images.unsplash.com/photo-1577083552431-6e5fd01aa342?auto=format&fit=crop&w=1000&q=85" alt="Sculptural artistic form"><span class="art-number">04</span></div>
+          <div class="art-meta"><div><h3>Form & Feeling</h3><p>Sculpture · Form</p></div><span>↗</span></div>
+        </article>
+        <article class="art-card tall reveal" data-category="portrait">
+          <div class="art-image"><img src="https://images.unsplash.com/photo-1579783901586-d88db74b4fe4?auto=format&fit=crop&w=1000&q=85" alt="Classical portrait painting"><span class="art-number">05</span></div>
+          <div class="art-meta"><div><h3>Human Stories</h3><p>Portrait · Fine art</p></div><span>↗</span></div>
+        </article>
+        <article class="art-card reveal" data-category="painting">
+          <div class="art-image"><img src="https://images.unsplash.com/photo-1579783900882-c0d3dad7b119?auto=format&fit=crop&w=1000&q=85" alt="Gallery artwork with rich colour"><span class="art-number">06</span></div>
+          <div class="art-meta"><div><h3>New Perspectives</h3><p>Painting · Mixed media</p></div><span>↗</span></div>
+        </article>
+      </div>
+      <p class="demo-note">Artwork shown is illustrative demo imagery and can be replaced with the gallery's own collection.</p>
+    </section>
+
+    <section class="statement">
+      <div class="statement-mark">“</div>
+      <p class="eyebrow reveal">THE BEAUTY OF CREATION</p>
+      <h2 class="reveal">Every piece begins<br>with a <em>feeling.</em></h2>
+      <div class="statement-bottom reveal"><span>ART IS A LANGUAGE<br>WITHOUT LIMITS.</span><span class="orbit">✳</span><span>MAKE ROOM<br>FOR WONDER.</span></div>
+    </section>
+
+    <section class="commission-section" id="commissions">
+      <div class="commission-image reveal"><img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=1200&q=90" alt="Artist's studio with creative materials"></div>
+      <div class="commission-copy">
+        <p class="eyebrow reveal">MADE WITH MEANING</p>
+        <h2 class="reveal">Have an idea?<br>Let's give it <em>form.</em></h2>
+        <p class="reveal">Looking for something personal, expressive or made to fit a particular space? Tell us what you have in mind and start a conversation about a custom piece.</p>
+        <a class="button button-outline reveal" href="#contact">Enquire about a commission <span>↗</span></a>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="contact-top reveal"><p class="eyebrow">START A CONVERSATION</p><span>WE'D LOVE TO HEAR FROM YOU</span></div>
+      <h2 class="reveal">Let's make<br><em>something matter.</em></h2>
+      <div class="contact-bottom reveal">
+        <p>Questions, collaborations or a piece you're searching for? Reach out and let's talk.</p>
+        <a class="button button-light" href="https://wa.me/2340000000000?text=Hello%20Delight%20Art%20Gallery%2C%20I%27d%20like%20to%20make%20an%20enquiry." target="_blank" rel="noopener">Message on WhatsApp <span>↗</span></a>
+      </div>
+      <div class="contact-location"><span>DELIGHT ART GALLERY</span><span>ILORIN · KWARA STATE · NIGERIA</span></div>
+    </section>
+  </main>
+
+  <footer class="footer"><a class="brand" href="#top"><span class="brand-mark" aria-hidden="true"><span class="brand-d">D</span><span class="brand-a">A</span></span><span class="brand-name">DELIGHT <i>ART GALLERY</i></span></a><span>WEBSITE CONCEPT BY <b>SWAG</b></span><a href="#top">BACK TO TOP ↑</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
